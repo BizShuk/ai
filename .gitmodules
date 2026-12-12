@@ -22,3 +22,7 @@
 	path = stts
 	url = https://github.com/BizShuk/stts
 	branch = master
+[submodule "rag"]
+	path = rag
+	url = https://github.com/BizShuk/rag.git
+	branch = master
