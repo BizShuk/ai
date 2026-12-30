@@ -33,3 +33,8 @@
 	url = https://github.com/BizShuk/rag.git
 	branch = master
 	ignore = all
+[submodule "colab"]
+	path = colab
+	url = https://github.com/bizshuk/colab.git
+	branch = master
+	ignore = all
